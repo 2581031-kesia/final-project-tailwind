@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hobi saya, perjalanan belajar, peta lokasi, dan katalog merek Mayora.">
+  <title>Galeri | Mayora Indah</title>
+  <link rel="icon" href="logo.png">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white font-['Arial',Helvetica,sans-serif] text-[14px] leading-normal text-gray-700 antialiased">
+  <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[100] focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:font-bold text-[#f3071b] focus:outline-2 focus:outline-[#f3071b]">Lewati ke konten utama</a>
+
+  <header class="relative z-50 lg:sticky lg:top-0">
+    <div class="h-[38px] bg-[#f3071b] text-white">
+      <div class="mx-auto flex h-full max-w-[1082px] items-center justify-end gap-3 px-4 xl:max-w-[1240px]">
+        <span class="text-[11px] font-normal">PT. MAYORA INDAH TBK.</span>
+        <a href="index.html" lang="id" aria-label="Bahasa Indonesia" class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+          <svg viewBox="0 0 30 18" class="box-content h-[18px] w-[30px] border-2 border-white" aria-hidden="true"><rect width="30" height="9" fill="#f3071b"/><rect y="9" width="30" height="9" fill="#fff"/></svg>
+        </a>
+        <a href="index.html" lang="en" aria-label="English" class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+          <svg viewBox="0 0 30 18" class="box-content h-[18px] w-[30px] border-2 border-white" aria-hidden="true"><rect width="30" height="18" fill="#1f3a8a"/><path d="M0 0L30 18M30 0L0 18" stroke="#fff" stroke-width="3.4"/><path d="M0 0L30 18M30 0L0 18" stroke="#d6212b" stroke-width="1.2"/><path d="M15 0v18M0 9h30" stroke="#fff" stroke-width="6"/><path d="M15 0v18M0 9h30" stroke="#d6212b" stroke-width="3.4"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="bg-white shadow-[0_2px_4px_rgba(0,0,0,0.45)]">
+      <div class="relative mx-auto flex max-w-[1082px] flex-col items-center gap-2 px-4 py-3 lg:h-[92px] lg:flex-row lg:justify-between lg:gap-0 lg:py-0 xl:max-w-[1240px]">
+        <a href="index.html" class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]"><img src="logo.png" alt="Logo PT Mayora Indah Tbk. - ke beranda" width="270" height="64" class="h-9 w-auto lg:h-[38px]"></a>
+        <nav id="menu" aria-label="Navigasi utama" class="w-full lg:w-auto">
+          <ul class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 md:flex-nowrap md:gap-x-1.5 xl:gap-x-2"><li><a href="index.html#sekilas" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Perusahaan</a></li><li><a href="freepage.html#merek" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Merek</a></li><li><a href="index.html#investor" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Informasi Bagi Investor</a></li><li><a href="index.html#tata-kelola" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Tata Kelola Perusahaan</a></li><li><a href="index.html#tanggung-jawab" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Tanggung Jawab Sosial</a></li><li><a href="index.html#berita" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Berita</a></li><li><a href="index.html#karier" class="block whitespace-nowrap py-1 text-xs uppercase md:text-[11px] xl:text-xs text-[#f3071b] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:py-0">Karier</a></li><li><a href="index.html#sekilas" aria-label="Cari" class="flex py-1 text-[#f3071b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] lg:p-0"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg></a></li><li><button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-pages" class="whitespace-nowrap rounded-sm border border-[#f3071b] px-3 py-2 text-xs font-bold md:px-2.5 md:py-1.5 md:text-[11px] xl:px-3 xl:py-2 xl:text-xs uppercase text-[#f3071b] transition duration-200 hover:bg-[#f3071b] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Menu ☰</button></li></ul>
+        </nav>
+        <ul id="menu-pages" aria-label="Halaman proyek" class="absolute right-4 top-full z-50 hidden min-w-[180px] border-t-2 border-[#f3071b] bg-white py-2 shadow-lg"><li><a href="biodata.html" class="block px-5 py-2.5 text-xs uppercase text-[#f3071b] hover:bg-[#f4f4f4] hover:underline aria-[current=page]:font-bold aria-[current=page]:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] focus-visible:-outline-offset-2">Biodata</a></li><li><a href="contact_us.html" class="block px-5 py-2.5 text-xs uppercase text-[#f3071b] hover:bg-[#f4f4f4] hover:underline aria-[current=page]:font-bold aria-[current=page]:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] focus-visible:-outline-offset-2">Kontak</a></li><li><a href="posts.html" class="block px-5 py-2.5 text-xs uppercase text-[#f3071b] hover:bg-[#f4f4f4] hover:underline aria-[current=page]:font-bold aria-[current=page]:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] focus-visible:-outline-offset-2">Posts</a></li><li><a href="freepage.html" aria-current="page" class="block px-5 py-2.5 text-xs uppercase text-[#f3071b] hover:bg-[#f4f4f4] hover:underline aria-[current=page]:font-bold aria-[current=page]:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b] focus-visible:-outline-offset-2">Galeri</a></li></ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="bg-[#f4f4f4] px-4 pb-10 pt-12 text-center"><h1 class="mb-4 text-[28px] font-normal uppercase leading-tight text-[#f3071b] md:text-[30px]">Galeri</h1><p class="mx-auto max-w-[672px] text-base leading-normal text-[#6f6f6f]">Hobi saya, perjalanan belajar, peta kantor pusat Mayora, dan contoh merek.</p></section>
+    <section class="px-4 py-12" aria-labelledby="judul-proyek">
+      <div class="mx-auto max-w-[1082px]">
+        <h2 id="judul-proyek" class="mb-7 text-[26px] font-normal uppercase leading-tight text-[#f3071b] text-center">Hobi Saya</h2>
+        <span class="mx-auto -mt-2 mb-6 block h-1 w-14 rounded-full bg-[#f3071b]"></span>
+        <ul class="grid grid-cols-[minmax(0,1fr)] gap-6 sm:grid-cols-2 lg:grid-cols-3"><li class="group rounded-3xl border-t-4 border-[#f3071b] bg-white p-6 text-center shadow-md transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-xl"><div class="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-[#f4f4f4] text-4xl transition duration-300 group-hover:bg-[#f3071b] motion-safe:group-hover:animate-bounce" aria-hidden="true">📖</div><h3 class="text-lg text-[#f3071b]">Membaca</h3><p class="mt-2 text-sm leading-relaxed text-[#6f6f6f]">Membaca membuat saya betah belajar hal baru dan membantu saya memahami materi kuliah dengan lebih tenang.</p></li><li class="group rounded-3xl border-t-4 border-[#f3071b] bg-white p-6 text-center shadow-md transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-xl"><div class="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-[#f4f4f4] text-4xl transition duration-300 group-hover:bg-[#f3071b] motion-safe:group-hover:animate-bounce" aria-hidden="true">🎤</div><h3 class="text-lg text-[#f3071b]">Menyanyi</h3><p class="mt-2 text-sm leading-relaxed text-[#6f6f6f]">Menyanyi adalah cara saya melepas penat setelah berjam-jam di depan layar dan menjaga semangat tetap hidup.</p></li><li class="group rounded-3xl border-t-4 border-[#f3071b] bg-white p-6 text-center shadow-md transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-xl"><div class="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-[#f4f4f4] text-4xl transition duration-300 group-hover:bg-[#f3071b] motion-safe:group-hover:animate-bounce" aria-hidden="true">🎨</div><h3 class="text-lg text-[#f3071b]">Mewarnai</h3><p class="mt-2 text-sm leading-relaxed text-[#6f6f6f]">Mewarnai melatih kesabaran dan rasa warna, yang ternyata berguna saat memilih palet warna untuk sebuah website.</p></li></ul>
+      </div>
+    </section>
+    
+    <dialog id="lightbox" aria-label="Foto diperbesar" class="m-auto w-[min(92vw,820px)] overflow-hidden rounded-3xl bg-white p-0 shadow-2xl backdrop:bg-black/80">
+      <figure>
+        <img id="lb-img" src="" alt="" width="800" height="600" class="aspect-[4/3] w-full object-cover">
+        <figcaption id="lb-cap" class="px-6 py-4 text-center text-base text-gray-900"></figcaption>
+      </figure>
+      <div class="flex items-center justify-between gap-2 border-t border-gray-200 px-4 py-3">
+        <button id="lb-prev" type="button" class="rounded-full border border-[#f3071b] px-5 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 hover:bg-[#f3071b] hover:text-white active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">&larr; Sebelumnya</button>
+        <button id="lb-close" type="button" class="rounded-full bg-[#f3071b] px-5 py-2 text-[13px] uppercase text-white transition duration-200 hover:bg-[#b00014] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Tutup</button>
+        <button id="lb-next" type="button" class="rounded-full border border-[#f3071b] px-5 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 hover:bg-[#f3071b] hover:text-white active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Berikutnya &rarr;</button>
+      </div>
+    </dialog>
+    <section class="bg-[#f4f4f4] px-4 py-12" aria-labelledby="judul-belajar">
+      <div class="mx-auto max-w-[760px]">
+        <h2 id="judul-belajar" class="mb-7 text-[26px] font-normal uppercase leading-tight text-[#f3071b] text-center">Perjalanan Belajar</h2>
+        <span class="mx-auto -mt-2 mb-6 block h-1 w-14 rounded-full bg-[#f3071b]"></span>
+        <ol class="ml-2 border-l-2 border-[#f3071b]"><li class="relative pb-8 pl-8 last:pb-0"><span class="absolute -left-[9px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#f3071b] bg-white" aria-hidden="true"></span><h3 class="text-base text-gray-900">HTML dan CSS dasar</h3><p class="mt-1 text-sm leading-relaxed text-[#6f6f6f]">Mulai dari membangun struktur halaman dengan elemen semantik (header, nav, main, section, footer) dan mengatur tampilannya dengan CSS biasa.</p></li><li class="relative pb-8 pl-8 last:pb-0"><span class="absolute -left-[9px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#f3071b] bg-white" aria-hidden="true"></span><h3 class="text-base text-gray-900">JavaScript</h3><p class="mt-1 text-sm leading-relaxed text-[#6f6f6f]">Menambahkan interaksi: menu yang bisa dibuka dan ditutup, slider, dan validasi formulir.</p></li><li class="relative pb-8 pl-8 last:pb-0"><span class="absolute -left-[9px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#f3071b] bg-white" aria-hidden="true"></span><h3 class="text-base text-gray-900">Tailwind CSS</h3><p class="mt-1 text-sm leading-relaxed text-[#6f6f6f]">Beralih dari CSS biasa ke utility class, termasuk prefiks responsif md: dan lg: dengan pendekatan mobile-first.</p></li><li class="relative pb-8 pl-8 last:pb-0"><span class="absolute -left-[9px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#f3071b] bg-white" aria-hidden="true"></span><h3 class="text-base text-gray-900">Meniru beranda Mayora</h3><p class="mt-1 text-sm leading-relaxed text-[#6f6f6f]">Menyamakan warna, ukuran font, dan jarak dengan situs asli lewat perbandingan tangkapan layar.</p></li><li class="relative pb-8 pl-8 last:pb-0"><span class="absolute -left-[9px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#f3071b] bg-white" aria-hidden="true"></span><h3 class="text-base text-gray-900">Fetch API</h3><p class="mt-1 text-sm leading-relaxed text-[#6f6f6f]">Mengambil data eksternal dan menampilkannya lengkap dengan status memuat dan pesan error.</p></li><li class="relative pb-8 pl-8 last:pb-0"><span class="absolute -left-[9px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#f3071b] bg-white" aria-hidden="true"></span><h3 class="text-base text-gray-900">Deploy</h3><p class="mt-1 text-sm leading-relaxed text-[#6f6f6f]">Mengunggah ke GitHub, men-deploy dengan Vercel, dan menghubungkan domain kesiastar.my.id.</p></li></ol>
+      </div>
+    </section>
+    <section class="px-4 py-12" aria-labelledby="judul-peta">
+      <div class="mx-auto max-w-[1082px]">
+        <h2 id="judul-peta" class="mb-7 text-[26px] font-normal uppercase leading-tight text-[#f3071b] text-center">Lokasi Kantor Pusat Mayora</h2>
+        <span class="mx-auto -mt-2 mb-6 block h-1 w-14 rounded-full bg-[#f3071b]"></span>
+        <p class="mx-auto mb-8 max-w-[672px] text-center text-base leading-normal text-[#6f6f6f]">Gedung Mayora, Jl. Tomang Raya Kav 21–23, Jakarta Barat.</p>
+        <div class="overflow-hidden rounded-3xl border border-gray-200 shadow-md">
+          <iframe title="Peta lokasi kantor pusat PT Mayora Indah Tbk. di Jakarta Barat" src="https://www.google.com/maps?q=Gedung+Mayora+Jl.+Tomang+Raya+Kav+21-23+Jakarta+Barat&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="block h-[300px] w-full border-0 md:h-[400px]"></iframe>
+        </div>
+        <p class="mt-4 text-center"><a href="https://www.google.com/maps/search/?api=1&amp;query=Gedung+Mayora+Tomang+Raya+Jakarta+Barat" target="_blank" rel="noopener noreferrer" class="inline-block rounded-full border border-[#f3071b] px-6 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Buka di Google Maps</a></p>
+      </div>
+    </section>
+    <section id="merek" class="scroll-mt-28 px-4 py-12 lg:scroll-mt-[136px]" aria-labelledby="judul-katalog">
+      <div class="mx-auto max-w-[1082px]">
+        <h2 id="judul-katalog" class="mb-7 text-[26px] font-normal uppercase leading-tight text-[#f3071b] text-center">Katalog Merek</h2>
+        <span class="mx-auto -mt-2 mb-6 block h-1 w-14 rounded-full bg-[#f3071b]"></span>
+        <div class="mb-8 flex flex-wrap justify-center gap-2" role="group" aria-label="Filter kategori"><button type="button" data-filter="Semua" aria-pressed="true" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Semua</button><button type="button" data-filter="Biskuit" aria-pressed="false" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Biskuit</button><button type="button" data-filter="Kembang Gula" aria-pressed="false" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Kembang Gula</button><button type="button" data-filter="Wafer" aria-pressed="false" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Wafer</button><button type="button" data-filter="Cokelat" aria-pressed="false" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Cokelat</button><button type="button" data-filter="Kopi" aria-pressed="false" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Kopi</button><button type="button" data-filter="Makanan Kesehatan" aria-pressed="false" class="rounded-full border border-[#f3071b] px-4 py-2 text-[13px] uppercase text-[#f3071b] transition duration-200 ease-in-out hover:bg-[#f3071b] hover:text-white active:scale-95 aria-pressed:bg-[#f3071b] aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3071b]">Makanan Kesehatan</button></div>
+        <p id="jumlah" role="status" class="mb-4 text-center text-sm text-[#6f6f6f]"></p>
+<ul id="daftar" class="grid grid-cols-[minmax(0,1fr)] gap-6 sm:grid-cols-2 lg:grid-cols-3">
+  <li data-cat="Biskuit" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="roma.jpg" alt="Roma" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Roma</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Biskuit</p>
+  </li>
+  <li data-cat="Biskuit" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="regal.jpg" alt="Marie Regal" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Marie Regal</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Biskuit</p>
+  </li>
+  <li data-cat="Biskuit" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="danisa.png" alt="Danisa" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Danisa</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Biskuit</p>
+  </li>
+  <li data-cat="Kembang Gula" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="kopiko.jpg" alt="Kopiko" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Kopiko</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Kembang Gula</p>
+  </li>
+  <li data-cat="Kembang Gula" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="kiss.jpg" alt="Kis" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Kis</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Kembang Gula</p>
+  </li>
+  <li data-cat="Wafer" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="astor.jpg" alt="Astor" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Astor</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Wafer</p>
+  </li>
+  <li data-cat="Wafer" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="beng-beng.jpg" alt="Beng-Beng" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Beng-Beng</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Wafer</p>
+  </li>
+  <li data-cat="Cokelat" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="choki.png" alt="Choki-Choki" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Choki-Choki</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Cokelat</p>
+  </li>
+  <li data-cat="Kopi" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="torabika.jpg" alt="Torabika" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Torabika</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Kopi</p>
+  </li>
+  <li data-cat="Kopi" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="kopiko78.jpg" alt="Kopiko 78°C" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Kopiko 78°C</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Kopi</p>
+  </li>
+  <li data-cat="Makanan Kesehatan" class="rounded-3xl border border-gray-200 bg-white p-5 shadow-sm transition duration-200 ease-in-out hover:-translate-y-1 hover:shadow-md">
+    <div class="mb-4 h-24 overflow-hidden rounded-2xl bg-[#f4f4f4]"><img src="energen.jpg" alt="Energen" loading="lazy" class="h-full w-full object-cover"></div>
+    <h3 class="text-base text-gray-900">Energen</h3>
+    <p class="mt-1 text-sm text-[#6f6f6f]">Kategori Makanan Kesehatan</p>
+  </li>
+</ul>       
+      <p class="mt-8 text-center text-xs text-[#6f6f6f]">Daftar ini hanya contoh sebagai latihan, bukan daftar lengkap produk Mayora.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-white">
+    <div class="bg-[#f3071b] py-10">
+      <div class="mx-auto grid max-w-[1082px] gap-8 px-4 lg:grid-cols-4">
+        <h2 class="sr-only">Peta situs dan kontak perusahaan</h2>
+        <div>
+          <div class="inline-block rounded-lg bg-white px-6 py-3"><img src="logo.png" alt="Logo Mayora" width="270" height="64" class="h-9 w-auto"></div>
+          <h3 class="mt-6 text-[13.5px] font-bold uppercase">PT. Mayora Indah Tbk.</h3>
+          <address class="mt-2 text-[12.5px] not-italic leading-relaxed">Gedung Mayora Jl. Tomang Raya Kav 21 – 23, Jakarta Barat<br><br>
+            <strong>P.</strong> <a href="tel:+622180637704" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">+62 (21) 806 377 04</a><br>
+            <strong>E.</strong> <a href="mailto:consumer@mayora.co.id" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">consumer@mayora.co.id</a></address>
+        </div>
+        <div class="grid gap-x-6 gap-y-10 sm:grid-cols-2 md:grid-cols-3 lg:col-span-3"><div class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="index.html#sekilas" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Perusahaan</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="index.html#sekilas" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Sekilas Tentang Mayora</a></li><li><a href="index.html#sekilas" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Struktur Organisasi PT Mayora Indah Tbk.</a></li><li><a href="index.html#sekilas" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Struktur Kepemilikan Mayora Indah</a></li></ul></div><div id="footer-merek" class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Merek</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Biskuit</a></li><li><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kembang Gula</a></li><li><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Wafer</a></li><li><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Cokelat</a></li><li><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kopi</a></li><li><a href="freepage.html#merek" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Makanan Kesehatan</a></li></ul></div><div class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Informasi Bagi Investor</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Laporan Tahunan Mayora</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Informasi Keuangan</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Informasi Rapat Umum Pemegang Saham Mayora</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Informasi Saham Mayora</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Informasi Obligasi Mayora</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Informasi Dividen PT Mayora Indah, Tbk</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Keterbukaan Informasi</a></li><li><a href="index.html#investor" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Public Expose</a></li></ul></div><div id="tata-kelola" class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Tata Kelola Perusahaan</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Pedoman Kerja</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Piagam Unit Audit Internal</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kode Etik Perusahaan</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Komite Nominasi Dan Remunerasi</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kebijakan Manajemen Resiko</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kebijakan Mekanisme Sistim Laporan Pelanggan</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kebijakan Pemenuhan Hak Kreditur</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kebijakan Seleksi Pemasok &amp; Vendor</a></li><li><a href="index.html#tata-kelola" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Anggaran Dasar Mayora</a></li></ul></div><div id="tanggung-jawab" class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="index.html#tanggung-jawab" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Tanggung Jawab Sosial</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="index.html#tanggung-jawab" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Lingkungan Hidup</a></li><li><a href="index.html#tanggung-jawab" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Praktik Ketenagakerjaan, Kesehatan dan Keselamatan Kerja</a></li><li><a href="index.html#tanggung-jawab" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Pengembangan Sosial dan Kemasyarakatan</a></li><li><a href="index.html#tanggung-jawab" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Tanggung Jawab Produk</a></li></ul></div><div class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="posts.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Berita</a></h3></div><div id="karier" class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="index.html#karier" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Karier</a></h3></div><div class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="index.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Halaman Proyek</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="index.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Beranda</a></li><li><a href="biodata.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Biodata</a></li><li><a href="contact_us.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Kontak</a></li><li><a href="posts.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Posts</a></li><li><a href="freepage.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Galeri</a></li></ul></div><div class="scroll-mt-28 lg:scroll-mt-[136px]"><h3 class="mb-2 text-[13.5px] font-bold uppercase"><a href="https://unai.edu/" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Tautan Kampus</a></h3><ul class="space-y-1.5 text-[12.5px] leading-snug"><li><a href="https://fti.unai.edu/" target="_blank" rel="noopener" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">FTI UNAI</a></li><li><a href="https://unai.edu/" target="_blank" rel="noopener" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">UNAI Website</a></li></ul></div></div>
+      </div>
+    </div>
+    <div class="bg-[#81000a] py-5">
+      <div class="mx-auto flex max-w-[1082px] flex-col gap-3 px-4 text-[13px] font-normal md:flex-row md:items-center md:justify-between">
+        <p>Copyright © 2018, PT Mayora Indah Tbk. All rights reserved. | Tugas Projek Final oleh Kesia Kristina Nababan</p>
+        <ul class="flex flex-wrap gap-x-[52px] gap-y-2">
+          <li><a href="https://www.mayoraindah.co.id/search" target="_blank" rel="noopener noreferrer" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Search</a></li>
+          <li><a href="contact_us.html" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Contact Us</a></li>
+          <li><a href="https://www.mayoraindah.co.id/" target="_blank" rel="noopener noreferrer" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Privacy Policy</a></li>
+          <li><a href="https://www.mayoraindah.co.id/" target="_blank" rel="noopener noreferrer" class="hover:underline focus-visible:outline-2 focus-visible:outline-white">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mb=document.getElementById('menu-btn'),mp=document.getElementById('menu-pages');
+    const shut=()=>{mp.classList.add('hidden');mb.setAttribute('aria-expanded','false');};
+    mb.addEventListener('click',e=>{e.stopPropagation();const o=mp.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',o);});
+    document.addEventListener('click',e=>{if(!mp.contains(e.target))shut();});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){shut();mb.focus();}});
+    
+    const lb = document.getElementById('lightbox');
+    const gambar = document.getElementById('lb-img');
+    const teks = document.getElementById('lb-cap');
+    const tombolFoto = document.querySelectorAll('#foto-grid button');
+    let sekarang = 0;
+
+    function tampilkan(n) {
+      sekarang = (n + tombolFoto.length) % tombolFoto.length;
+      const foto = tombolFoto[sekarang].querySelector('img');
+      gambar.src = foto.src;
+      gambar.alt = foto.alt;
+      teks.textContent = foto.alt;
+    }
+
+    tombolFoto.forEach((tombol, n) => {
+      tombol.addEventListener('click', () => {
+        tampilkan(n);
+        lb.showModal();
+      });
+    });
+    document.getElementById('lb-prev').addEventListener('click', () => tampilkan(sekarang - 1));
+    document.getElementById('lb-next').addEventListener('click', () => tampilkan(sekarang + 1));
+    document.getElementById('lb-close').addEventListener('click', () => lb.close());
+   
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+    
+    lb.addEventListener('close', () => tombolFoto[sekarang].focus());
+    
+    lb.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') tampilkan(sekarang - 1);
+      if (e.key === 'ArrowRight') tampilkan(sekarang + 1);
+    });
+
+    const kotak = document.querySelectorAll('.reveal');
+    const kurangiGerak = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ('IntersectionObserver' in window && !kurangiGerak) {
+      kotak.forEach((el, n) => {
+        el.classList.add('opacity-0', 'translate-y-8', 'transition', 'duration-700', 'ease-out');
+        el.style.transitionDelay = (n % 3) * 120 + 'ms';
+      });
+      const pengamat = new IntersectionObserver(daftar => {
+        daftar.forEach(item => {
+          if (item.isIntersecting) {
+            item.target.classList.remove('opacity-0', 'translate-y-8');
+            pengamat.unobserve(item.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      kotak.forEach(el => pengamat.observe(el));
+    }
+
+    const btns=[...document.querySelectorAll('[data-filter]')],items=[...document.querySelectorAll('#daftar li')],jumlah=document.getElementById('jumlah');
+    function apply(c){let n=0;items.forEach(li=>{const show=c==='Semua'||li.dataset.cat===c;li.classList.toggle('hidden',!show);if(show)n++;});
+      btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===c?'true':'false'));jumlah.textContent='Menampilkan '+n+' merek'+(c==='Semua'?'.':' kategori '+c+'.');}
+    btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.filter)));apply('Semua');
+  </script>
+</body>
+</html>
